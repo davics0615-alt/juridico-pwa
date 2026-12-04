@@ -1,0 +1,14 @@
+name = "juridico-tramita-push"
+main = "index.js"
+compatibility_date = "2026-12-01"
+
+[triggers]
+crons = ["*/15 * * * *"]
+
+[[kv_namespaces]]
+binding = "PUSH_STORE"
+id = "SUBSTITUA_PELO_ID_DO_KV"
+
+[vars]
+ALLOWED_ORIGIN = "https://SEU-USUARIO.github.io"
+VAPID_SUBJECT = "mailto:seu-email@exemplo.com"
